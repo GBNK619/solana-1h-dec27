@@ -73,3 +73,5 @@ the TypeScript as-is). Locally, with the competition kit unpacked:
 ```sh
 node cli/makefun.mjs grade-local --kit . --bot <this repository> --driver process
 ```
+
+Validated locally before submission.
